@@ -20,6 +20,10 @@ Supermicro was the company that mostly all of the server motherboards that is us
 
 Once the officials discovered the chips in some of the motherboards, China started to produce an even smaller chip. It is said that they started to embed the chips between the microfiber of the motherboards. So that officials would have to use X-ray to expose the chips. How officials were able to track down the corrupted motherboards to the source was to work backwards from the seller to find the manufacturer. “Components leave a wake of shipping manifests and invoices. Boards have serial numbers that trace to specific factories.” (Robertson & Riley, 2018)
 
+### Work Cited
+
+Robertson, J., & Riley, M. (2018, October 4). The Big Hack: How China Used a Tiny Chip to Infiltrate U.S. Companies. Bloomberg.com; Bloomberg. https://web.archive.org/web/20190330085155/https://www.bloomberg.com/news/features/2018-10-04/the-big-hack-how-china-used-a-tiny-chip-to-infiltrate-america-s-top-companies
+
 
 ## Things I want to know more about
 
