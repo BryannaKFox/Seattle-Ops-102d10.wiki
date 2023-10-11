@@ -2,6 +2,8 @@
 
 **Begin with a statement addressing why this topic matters as it relates to what you are studying in this module.**
 
+This is very valuable to learn because it can eliminate trying to find the correct version of a program or possible trying to contact a company just to receive a ISO file. Usually, ISO files can be found online and it can be formatted onto a flash drive. 
+
 1. **What is an ISO File?**
 
 An ISO file is an "Image", this is a file that would include an entire program or application that can be ran and operated. "...a single file that's a perfect representation of an entire CD, DVD, or BD. The entire contents of a disc can be precisely duplicated in a single ISO file."(https://www.facebook.com/lifewire, 2019)
