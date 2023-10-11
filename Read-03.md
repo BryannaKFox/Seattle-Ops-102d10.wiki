@@ -24,7 +24,7 @@ The CMOS is Complementary Metal Oxide Semiconductor. It is used to produce integ
 
 The CMOS battery works with the PC during the booting process. "The CMOS is a non-volatile RAM … because it is powered by the CMOS battery when the system switched off."(BIOS | BIOS - Basic Input Output System | BIOS Setup and CMOS Reset, 2019) The battery retains the stored data just as the RAM, but it keeps working when the PC is turned off.
 
-###Work Cited
+### Work Cited
 
 BIOS | BIOS - Basic Input Output System | BIOS Setup And CMOS Reset. (2019, May 29). Learn Computer Science. https://www.learncomputerscienceonline.com/bios/
 
