@@ -19,7 +19,8 @@ A relative path is somewhere you would end up considering only your current path
 
 4. **Explain what Linux is, using anything except English.**
 
-Linux is like a puppet. You can tell it what to do and say. You are in control of everything. You can do whatever you want as long as you can think of it. 
+Linux是一个自由和开放源代码的操作系统内核，它是由芬兰软件工程师Linus Torvalds于1991年首次发布。它的设计基于Unix操作系统，具有稳定性、安全性和可靠性。Linux内核由许多贡献者共同开发，形成了一个庞大而活跃的社区。该操作系统在各种设备和计算机系统上广泛使用，包括个人计算机、服务器、移动设备和嵌入式系统。 Linux的分发版本（发行版）包括Debian、Ubuntu、Red Hat、Fedora等，
+(https://chat.openai.com/share/4cf12393-1afb-4fd3-ac2b-5e4d58b8cc77) 
 
 ### Work Cited
 
