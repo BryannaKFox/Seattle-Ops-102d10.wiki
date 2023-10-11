@@ -4,7 +4,7 @@
 
 Having a secure and steady network is important when trying to do anything on a computer. In this module we are being introduced to RDP (Remote Desktop Connection). I know from using RDP on a daily basis at work that this is an essential part of being in the IT field. RDP allows you to access another PC of VM (virtual machine) from one PC or even a laptop. To RDP there needs to be a strong connection between the pc or the VM to the network. If the pc or VM is not online or connected then it will be impossible to connect via RDP. 
 
-## SSH Protocol (Ylonen, 1996)
+## SSH Protocol 
 
 1. **What is the Secure Shell (SSH) Protocol?**
 
